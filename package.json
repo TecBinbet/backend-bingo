@@ -1,0 +1,32 @@
+{
+  "name": "javascript",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/backend/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.1",
+    "vite": "^5.1.6"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongodb": "^6.18.0"
+  },
+  "description": "\"# backend-bingo\"  \r \"# backend-bingo\"  \r \"# backend-bingo\"",
+  "main": "server.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TecBinbet/backend-bingo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TecBinbet/backend-bingo/issues"
+  },
+  "homepage": "https://github.com/TecBinbet/backend-bingo#readme"
+}
